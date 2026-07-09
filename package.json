@@ -1,0 +1,53 @@
+{
+  "name": "document-tools",
+  "version": "1.0.0",
+  "description": "Document Tools - Merge, Compress, Convert PDF, Word and Images",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "pdf",
+    "merge",
+    "compress",
+    "convert",
+    "word",
+    "image",
+    "png",
+    "jpg",
+    "webp",
+    "express",
+    "node"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-fileupload": "^1.5.1",
+    "fs-extra": "^11.3.0",
+    "image-size": "^2.0.2",
+    "jszip": "^3.10.1",
+    "libreoffice-convert": "^1.6.1",
+    "mammoth": "^1.9.1",
+    "mime-types": "^2.1.35",
+    "mkdirp": "^3.0.1",
+    "multer": "^1.4.5-lts.2",
+    "pdf-lib": "^1.17.1",
+    "pdf-parse": "^1.1.1",
+    "pdf-poppler": "^0.2.1",
+    "pdf2pic": "^3.1.4",
+    "sharp": "^0.33.5",
+    "uuid": "^11.0.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

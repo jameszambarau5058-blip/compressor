@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kombo_James  Document Tools</title>
+<link rel="stylesheet" href="style(1).css">
+</head>
+<body>
+<header>
+  <h1>Kombo_James  Document Tools </h1>
+  <p>Merge, Compress and Convert Documents</p>
+</header>
+
+<nav>
+  <button data-tool="merge">Merge PDF</button>
+  <button data-tool="compress">Compress PDF</button>
+  <button data-tool="convert">Convert</button>
+  <button data-tool="image">Images</button>
+  <button data-tool="split">Split PDF</button>
+  <button data-tool="watermark">Watermark</button>
+  <button data-tool="password">Password</button>
+</nav>
+
+<main>
+<section class="upload">
+<h2 id="toolTitle">Upload Files</h2>
+<div id="dropZone">
+  <p>Drag & Drop files here</p>
+  <input id="fileInput" type="file" multiple>
+</div>
+<button id="uploadBtn">Process</button>
+</section>
+
+<section class="progress">
+<h2>Progress</h2>
+<progress id="progressBar" value="0" max="100"></progress>
+<span id="progressText">0%</span>
+</section>
+
+<section class="results">
+<h2>Results</h2>
+<div id="resultArea">No processed files yet.</div>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2026 Document Tools</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
